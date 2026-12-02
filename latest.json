@@ -1,11 +1,11 @@
 {
-  "build": 1,
+  "build": 2,
   "files": [
     {
       "path": "app.py",
-      "url": "releases/1/app.py",
-      "size": 28,
-      "sha256": "75bd91c086c45da8175b2164d25447d3615684b0d26e157f4268ef01c2f600d4"
+      "url": "releases/2/app.py",
+      "size": 23,
+      "sha256": "6c9ebbb00f0b8e62f83f54c4477f75037a65c8d6ab6ef60337377e3ebdb9ff62"
     }
   ]
 }
